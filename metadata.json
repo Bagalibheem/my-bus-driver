@@ -1,0 +1,6 @@
+{
+  "name": "My Bus Driver",
+  "description": "Karnataka transit driver app featuring quick login, active bus selection, scheduled trip and stop details, and one-tap trip starting with location sharing status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
